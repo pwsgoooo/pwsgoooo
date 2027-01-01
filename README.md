@@ -66,16 +66,16 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
     <th width="100">Acquired</th>
   </tr>
   <tr>
+    <td>간호조무사</td>
+    <td align="center">2026.10</td>
+  </tr>
+  <tr>
     <td>생명보험</td>
     <td align="center">2023.01</td>
   </tr>
   <tr>
     <td>제3보험</td>
     <td align="center">2023.01</td>
-  </tr>
-  <tr>
-    <td>간호조무사</td>
-    <td align="center">2026.10</td>
   </tr>
 </table>
 <br/>
