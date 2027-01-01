@@ -21,10 +21,10 @@ Memory Architecture – Learning how memory works and how systems manage resourc
 Hardware & Software Engineering – Building a fundamental understanding of computer systems and software.<br/>
 📚 Continuously developing practical technical skills based on these core computer science concepts.<br/><br/>
 
-<table style="width:1000">
+<table width="1000">
   <tr>
-    <th width="70%">Certification</th>
-    <th width="30%">Acquired</th>
+    <th width="700">Certification</th>
+    <th width="300">Acquired</th>
   </tr>
   <tr>
     <td style="white-space: nowrap;">AI-900 (Microsoft Azure AI Fundamentals)</td>
