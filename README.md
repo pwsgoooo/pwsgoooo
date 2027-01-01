@@ -23,7 +23,7 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
 
 📜 **Certifications**
 
-**IT & Data Certifications**
+**Technical Certifications**
 
 | Certification | Acquired |
 |---|---|
@@ -35,13 +35,15 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
 | 정보처리기사 | 2019.11 |
 | 컴퓨터활용능력 2급 | 2014.08 |
 
-**Healthcare Certification**
+**Domain Knowledge**
 
 | Certification | Acquired |
 |---|---|
 | 간호조무사 | 2026.10 |
+| 생명보험 | 2023.01 |
+| 제3보험 | 2023.01 |
 
-**Other Certifications**
+**General Competencies**
 
 | Certification | Acquired |
 |---|---|
