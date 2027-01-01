@@ -21,8 +21,7 @@ Memory Architecture – Learning how memory works and how systems manage resourc
 Hardware & Software Engineering – Building a fundamental understanding of computer systems and software.<br/>
 📚 Continuously developing practical technical skills based on these core computer science concepts.<br/><br/>
 
-📜 **Certifications**
-
+📜 **Certifications**<br/><br/>
 **Technical Certifications**
 
 <table width="500">
@@ -59,7 +58,7 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
     <td align="center">2014.08</td>
   </tr>
 </table>
-
+<br/>
 **Domain Knowledge**
 
 <table width="500">
@@ -80,7 +79,7 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
     <td align="center">2026.10</td>
   </tr>
 </table>
-
+<br/>
 **General Competencies**
 
 <table width="500">
