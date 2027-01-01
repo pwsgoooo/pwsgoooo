@@ -22,6 +22,7 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
 📚 Continuously developing practical technical skills based on these core computer science concepts.<br/><br/>
 
 📜 **Certifications**<br/><br/>
+<table></table>
 > Technical Certification
 <table width="500">
   <tr>
