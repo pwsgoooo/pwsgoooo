@@ -22,8 +22,7 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
 📚 Continuously developing practical technical skills based on these core computer science concepts.<br/><br/>
 
 📜 **Certifications**<br/><br/>
-**Technical Certifications**
-
+> Technical Certification
 <table width="500">
   <tr>
     <th width="400">Certification</th>
@@ -59,8 +58,7 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
   </tr>
 </table>
 <br/>
-**Domain Knowledge**
-
+> Domain Knowledge
 <table width="500">
   <tr>
     <th width="400">Certification</th>
@@ -80,8 +78,7 @@ Hardware & Software Engineering – Building a fundamental understanding of comp
   </tr>
 </table>
 <br/>
-**General Competencies**
-
+> General Competencies
 <table width="500">
   <tr>
     <th width="400">Certification</th>
