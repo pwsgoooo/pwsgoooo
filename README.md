@@ -21,34 +21,41 @@ Memory Architecture – Learning how memory works and how systems manage resourc
 Hardware & Software Engineering – Building a fundamental understanding of computer systems and software.<br/>
 📚 Continuously developing practical technical skills based on these core computer science concepts.<br/><br/>
 
-📜 **Certifications**
-
-**Technical Certifications**
-
-| Certification | Acquired |
-|---|---|
-| AI-900 (Microsoft Azure AI Fundamentals) | 2023.10 |
-| 빅데이터분석기사 | 2023.07 |
-| SQLD | 2022.12 |
-| ADsP | 2021.06 |
-| 사무자동화산업기사 | 2020.08 |
-| 정보처리기사 | 2019.11 |
-| 컴퓨터활용능력 2급 | 2014.08 |
+<table width="80%">
+  <tr>
+    <th width="55%">Certification</th>
+    <th width="25%">Acquired</th>
+  </tr>
+  <tr>
+    <td>AI-900 (Microsoft Azure AI Fundamentals)</td>
+    <td>2023.10</td>
+  </tr>
+  <tr>
+    <td>빅데이터분석기사</td>
+    <td>2023.07</td>
+  </tr>
+</table>
 
 **Domain Knowledge**
 
-| Certification | Acquired |
-|---|---|
-| 간호조무사 | 2026.10 |
-| 생명보험 | 2023.01 |
-| 제3보험 | 2023.01 |
-
-**General Competencies**
-
-| Certification | Acquired |
-|---|---|
-| 한국사능력검정 1급 | 2019.11 |
-| 국가공인 한국실용글쓰기 3급 | 2019.08 |
+<table width="100%">
+  <tr>
+    <th width="70%">Certification</th>
+    <th width="30%">Acquired</th>
+  </tr>
+  <tr>
+    <td>생명보험</td>
+    <td>2023.01</td>
+  </tr>
+  <tr>
+    <td>제3보험</td>
+    <td>2023.01</td>
+  </tr>
+  <tr>
+    <td>간호조무사</td>
+    <td>2026.10</td>
+  </tr>
+</table>
 
 📂 Featured Projects<br/>
 Data Analysis – Currently exploring and analyzing data using Python.<br/><br/>
